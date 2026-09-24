@@ -1,0 +1,23 @@
+[theme]
+base = "light"
+primaryColor = "#1F4E78"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+font = "sans serif"
+
+
+[server]
+headless = true
+port = 8501
+# Keep CORS enabled and restrict it to this machine instead of disabling it:
+# Streamlit warns loudly that enableCORS = false allows any origin to reach
+# the app and its upload routes.
+enableCORS = true
+corsAllowedOrigins = ["http://localhost:8501", "http://127.0.0.1:8501"]
+enableXsrfProtection = true
+# Cap on uploaded CSV size for batch scoring, in megabytes.
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false

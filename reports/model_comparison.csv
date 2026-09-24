@@ -1,0 +1,4 @@
+model,imbalance_strategy,accuracy,precision,recall,f1,roc_auc,pr_auc,training_time_seconds,evaluation_split
+Logistic Regression,smote,0.971381,0.05,0.904255,0.09476,0.977963,0.788648,5.412,validation
+Random Forest,class_weight,0.999559,0.88764,0.840426,0.863388,0.979909,0.863786,125.1,validation
+XGBoost,class_weight,0.999665,0.941176,0.851064,0.893855,0.97606,0.887146,19.679,validation

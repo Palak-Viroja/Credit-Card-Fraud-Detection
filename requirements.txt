@@ -1,0 +1,20 @@
+# Core runtime requirements (versions tested: see README "Environment").
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+imbalanced-learn>=0.11
+xgboost>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+streamlit>=1.30
+joblib>=1.3
+
+# Parquet reader used by convert_openml_to_csv.py (OpenML mirror step only).
+pyarrow>=14.0
+
+# Test suite.
+pytest>=7.4
+
+# Optional: local SHAP explanations in src/explain.py. The code degrades to
+# native feature importances when shap is not installed, so it is not required.
+# shap>=0.44
